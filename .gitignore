@@ -18,4 +18,5 @@ MemoryCaptures/
 *.mdb
 *.opendb
 *.VC.db
+*.zip
 .DS_Store
